@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sermons | Hebron Church</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="overlay">
+    <h1>Sermons</h1>
+    <p>Listen and Watch the Word of God</p>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sermons.html">Sermons</a>
+  </nav>
+</header>
+
+<section class="section">
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="tab active" onclick="showSermons('audio')">🎧 Audio</button>
+    <button class="tab" onclick="showSermons('video')">🎥 Video</button>
+  </div>
+
+  <!-- AUDIO SERMONS -->
+  <div id="audio" class="sermon-content active">
+    <div class="cards">
+      <div class="card">
+        <h3>Faith and Obedience</h3>
+        <audio controls>
+          <source src="sermons/faith.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+
+      <div class="card">
+        <h3>The Power of Prayer</h3>
+        <audio controls>
+          <source src="sermons/prayer.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIDEO SERMONS -->
+  <div id="video" class="sermon-content">
+    <div class="cards">
+      <div class="card">
+        <h3>Walking in the Spirit</h3>
+        <video controls width="100%">
+          <source src="sermons/spirit.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="card">
+        <h3>Living by Faith</h3>
+        <video controls width="100%">
+          <source src="sermons/faith-video.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Hebron Church. All Rights Reserved.</p>
+</footer>
+
+<script src="sermons.js"></script>
+</body>
+</html>
